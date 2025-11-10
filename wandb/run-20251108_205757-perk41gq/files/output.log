@@ -1,0 +1,10 @@
+100% 250/250 [00:36<00:00,  6.83it/s]
+{'loss': 1.9222, 'grad_norm': 7.254006862640381, 'learning_rate': 1.6080000000000002e-05, 'epoch': 0.2}
+{'loss': 1.7243, 'grad_norm': 17.370012283325195, 'learning_rate': 1.2080000000000001e-05, 'epoch': 0.4}
+{'loss': 1.5017, 'grad_norm': 11.898126602172852, 'learning_rate': 8.08e-06, 'epoch': 0.6}
+{'loss': 1.3585, 'grad_norm': 12.7329740524292, 'learning_rate': 4.08e-06, 'epoch': 0.8}
+{'loss': 1.2598, 'grad_norm': 9.287224769592285, 'learning_rate': 8e-08, 'epoch': 1.0}
+                                   
+{'eval_loss': 1.2585278749465942, 'eval_runtime': 1.6092, 'eval_samples_per_second': 310.721, 'eval_steps_per_second': 19.886, 'epoch': 1.0}
+{'train_runtime': 130.1431, 'train_samples_per_second': 15.368, 'train_steps_per_second': 1.921, 'train_loss': 1.5532907104492188, 'epoch': 1.0}
+Model saved to models/distilroberta_finetuned

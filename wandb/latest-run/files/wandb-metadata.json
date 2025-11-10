@@ -1,0 +1,37 @@
+{
+  "os":  "Linux-6.6.105+-x86_64-with-glibc2.35",
+  "python":  "CPython 3.12.12",
+  "startedAt":  "2025-11-08T20:57:57.725950Z",
+  "args":  [
+    "--quick"
+  ],
+  "program":  "-m src.train_roberta",
+  "email":  "akashbera7120@gmail.com",
+  "root":  "/content/project-main/project-main",
+  "host":  "9b4c026b2a26",
+  "executable":  "/usr/bin/python3",
+  "cpu_count":  1,
+  "cpu_count_logical":  2,
+  "gpu":  "Tesla T4",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "120942624768",
+      "used":  "47962206208"
+    }
+  },
+  "memory":  {
+    "total":  "13605851136"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "Tesla T4",
+      "memoryTotal":  "16106127360",
+      "cudaCores":  2560,
+      "architecture":  "Turing",
+      "uuid":  "GPU-913303a0-e770-32b3-a071-9fadb726b54b"
+    }
+  ],
+  "cudaVersion":  "12.4",
+  "writerId":  "bw94clzmihccrqoowltakbne3ow21rsl"
+}
